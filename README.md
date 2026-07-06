@@ -96,21 +96,6 @@ This repository contains:
 
 ---
 
-# Gallery
-
-> Add your best rover images here.
-
-Example:
-
-- Front View
-- Side View
-- Excavation Mechanism
-- Electrical Panel
-- Competition Arena
-- Winning Moment
-
----
-
 # Development Journey
 
 The rover was developed through multiple stages:
